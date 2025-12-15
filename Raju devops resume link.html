@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Naga Raju | Senior DevOps Engineer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Senior DevOps Engineer Resume - Naga Raju" />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --bg-light: #111827;
+      --card: #020617;
+      --accent: #38bdf8;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --border: #1f2937;
+      --chip-bg: #020617;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #1f2937 0, #020617 55%);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 24px;
+    }
+
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: linear-gradient(135deg, rgba(15,23,42,0.98), rgba(8,47,73,0.98));
+      border-radius: 18px;
+      border: 1px solid rgba(148,163,184,0.25);
+      box-shadow: 0 22px 60px rgba(15,23,42,0.85);
+      overflow: hidden;
+    }
+
+    header {
+      padding: 28px 32px 20px 32px;
+      border-bottom: 1px solid rgba(148,163,184,0.25);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+      justify-content: space-between;
+      background: radial-gradient(circle at top left, rgba(56,189,248,0.16), transparent 55%);
+    }
+
+    .name-block h1 {
+      font-size: 1.9rem;
+      letter-spacing: 0.03em;
+    }
+
+    .name-block h2 {
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--accent);
+      margin-top: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .contact {
+      font-size: 0.9rem;
+      text-align: right;
+    }
+
+    .contact a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 1.7fr);
+      gap: 28px;
+      padding: 24px 32px 28px 32px;
+    }
+
+    section {
+      margin-bottom: 20px;
+    }
+
+    h3.section-title {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(148,163,184,0.4);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .summary-card,
+    .card {
+      background: linear-gradient(145deg, rgba(15,23,42,0.95), rgba(15,23,42,0.93));
+      border-radius: 14px;
+      border: 1px solid rgba(148,163,184,0.25);
+      padding: 14px 16px;
+    }
+
+    .summary-card p {
+      font-size: 0.9rem;
+      color: #e5e7eb;
+    }
+
+    .summary-card p + p {
+      margin-top: 6px;
+    }
+
+    .summary-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .summary-chip {
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      border: 1px solid rgba(148,163,184,0.35);
+      background: radial-gradient(circle at top left, rgba(56,189,248,0.2), transparent 70%);
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .experience-item {
+      margin-bottom: 16px;
+    }
+
+    .exp-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 4px;
+      margin-bottom: 4px;
+    }
+
+    .exp-role {
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+
+    .exp-company {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .exp-meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .exp-body {
+      font-size: 0.88rem;
+      margin-top: 6px;
+      color: #e5e7eb;
+    }
+
+    .exp-body ul {
+      list-style: disc;
+      padding-left: 18px;
+      margin-top: 4px;
+    }
+
+    .exp-body li {
+      margin-bottom: 3px;
+    }
+
+    .tag-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(148,163,184,0.4);
+      background: rgba(15,23,42,0.96);
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .skills-group {
+      margin-bottom: 12px;
+    }
+
+    .skills-group-title {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .skills-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .chip {
+      font-size: 0.76rem;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--chip-bg);
+      border: 1px solid rgba(148,163,184,0.35);
+      color: #cbd5f5;
+      white-space: nowrap;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 4px 10px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    footer {
+      padding: 0 32px 20px 32px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 6px;
+      border-top: 1px solid rgba(148,163,184,0.25);
+    }
+
+    @media (max-width: 800px) {
+      main {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 18px 18px 22px 18px;
+      }
+
+      header {
+        padding: 20px 18px 14px 18px;
+      }
+
+      .contact {
+        text-align: left;
+      }
+
+      .page {
+        border-radius: 0;
+      }
+
+      body {
+        padding: 0;
+        background: #020617;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="name-block">
+        <h1>Naga Raju</h1>
+        <h2>Senior DevOps Engineer</h2>
+      </div>
+      <div class="contact">
+        <div>Saint Louis, MO</div>
+        <div>Cell: <a href="tel:+13143302176">+1 (314) 330-2176</a></div>
+        <div>Email: <a href="mailto:Rajudevops7777@gmail.com">Rajudevops7777@gmail.com</a></div>
+      </div>
+    </header>
+
+    <main>
+      <!-- LEFT COLUMN -->
+      <div>
+        <!-- SUMMARY -->
+        <section>
+          <div class="pill">Profile</div>
+          <div class="summary-card">
+            <p>Senior DevOps Engineer with 9+ years of experience designing, automating, and operating cloud-native and on‑prem infrastructure for large, distributed applications.</p>
+            <p>Specializes in CI/CD, Kubernetes, containers, and Infrastructure as Code across AWS and Azure, with a strong focus on reliability, security, and observability.</p>
+            <p>Known for building repeatable delivery pipelines, standardizing environments, and collaborating with development and security teams to accelerate releases while reducing risk.</p>
+            <div class="summary-highlights">
+              <span class="summary-chip">AWS &amp; Azure</span>
+              <span class="summary-chip">Kubernetes &amp; Docker</span>
+              <span class="summary-chip">Terraform &amp; CloudFormation</span>
+              <span class="summary-chip">Jenkins / GitHub / GitLab CI</span>
+              <span class="summary-chip">Security &amp; Compliance</span>
+              <span class="summary-chip">Monitoring &amp; SRE mindset</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section>
+          <h3 class="section-title">Experience</h3>
+
+          <div class="card">
+            <!-- Enterprise -->
+            <div class="experience-item">
+              <div class="exp-header">
+                <div>
+                  <div class="exp-role">Senior DevOps Engineer</div>
+                  <div class="exp-company">Enterprise, Saint Louis, MO</div>
+                </div>
+                <div class="exp-meta">Oct 2024 – Present</div>
+              </div>
+              <div class="exp-body">
+                <ul>
+                  <li>Designed and implemented standardized AWS infrastructure for microservices using Terraform and CloudFormation, improving environment consistency and provisioning speed.</li>
+                  <li>Built Jenkins and GitLab CI/CD pipelines to automate build, test, container image creation, and deployment for Kubernetes workloads.</li>
+                  <li>Deployed and managed Kubernetes clusters with Helm and Istio Service Mesh to provide secure service discovery, traffic routing, and observability.</li>
+                  <li>Automated configuration management, patching, and infrastructure provisioning with Ansible integrated into CI/CD pipelines.</li>
+                  <li>Migrated legacy on‑prem workloads to AWS using blue/green and rolling strategies to achieve near zero‑downtime releases.</li>
+                  <li>Implemented monitoring and alerting with CloudWatch, Grafana, and Nagios; tuned Auto Scaling, ELB, CDN, and SSL to improve performance and availability.</li>
+                  <li>Automated operational tasks and reports using Python and Bash, reducing manual effort and production incidents.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Deloitte -->
+            <div class="experience-item">
+              <div class="exp-header">
+                <div>
+                  <div class="exp-role">Senior DevOps Engineer</div>
+                  <div class="exp-company">Deloitte, Sacramento, CA</div>
+                </div>
+                <div class="exp-meta">Jul 2022 – Sep 2024</div>
+              </div>
+              <div class="exp-body">
+                <ul>
+                  <li>Built and operated secure Azure Government cloud environments with Terraform and ARM templates aligned to CMMC Level 2 and FedRAMP controls.</li>
+                  <li>Automated CI/CD with Azure DevOps and GitHub Actions for containerized applications running on Azure Kubernetes Service (AKS).</li>
+                  <li>Implemented Azure Policy, Security Center, RBAC, and Key Vault to enforce compliance, protect identities, and secure secrets.</li>
+                  <li>Automated provisioning of Azure AD, VNets, Firewalls, Storage, and monitoring using Infrastructure as Code and Azure Automation.</li>
+                  <li>Led migration of workloads from on‑prem and AWS to Azure Government with high availability and disaster recovery strategies.</li>
+                  <li>Created PowerShell and Python automation for patching, cloud housekeeping, and continuous compliance checks.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- MTX -->
+            <div class="experience-item">
+              <div class="exp-header">
+                <div>
+                  <div class="exp-role">Senior DevOps Engineer</div>
+                  <div class="exp-company">MTX Corporation, Dallas, TX</div>
+                </div>
+                <div class="exp-meta">Aug 2021 – Jun 2022</div>
+              </div>
+              <div class="exp-body">
+                <ul>
+                  <li>Designed secure AWS architectures with Terraform and CloudFormation for banking and financial services applications.</li>
+                  <li>Implemented CI/CD using Jenkins, GitHub Actions, and AWS CodePipeline for Java and Node.js microservices.</li>
+                  <li>Managed Kubernetes clusters and Istio for service discovery, traffic management, and workload security.</li>
+                  <li>Integrated CloudWatch, Grafana, and Splunk for centralized logging, metrics, and proactive alerting.</li>
+                  <li>Enforced security using IAM policies, security groups, and encryption of sensitive data in transit and at rest.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- NTT Data -->
+            <div class="experience-item">
+              <div class="exp-header">
+                <div>
+                  <div class="exp-role">DevOps Engineer</div>
+                  <div class="exp-company">NTT Data, India</div>
+                </div>
+                <div class="exp-meta">Nov 2017 – Sep 2020</div>
+              </div>
+              <div class="exp-body">
+                <ul>
+                  <li>Migrated enterprise applications from on‑prem to AWS using Terraform and CloudFormation for automated provisioning.</li>
+                  <li>Built CI/CD pipelines in Jenkins and GitLab CI for Java and Python microservices.</li>
+                  <li>Managed Kubernetes and OpenShift clusters with Helm charts and manifests for multi‑environment deployments.</li>
+                  <li>Automated configuration management and patching with Ansible and Shell scripts across Linux fleets.</li>
+                  <li>Implemented monitoring with CloudWatch, Nagios, and Grafana, improving mean time to detect and resolve incidents.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Valuelabs -->
+            <div class="experience-item">
+              <div class="exp-header">
+                <div>
+                  <div class="exp-role">Software Engineer / DevOps</div>
+                  <div class="exp-company">Valuelabs, India</div>
+                </div>
+                <div class="exp-meta">Jun 2014 – Oct 2017</div>
+              </div>
+              <div class="exp-body">
+                <ul>
+                  <li>Migrated on‑prem infrastructure to AWS using Terraform and CloudFormation, including VPC, subnets, route tables, and security groups.</li>
+                  <li>Built CI/CD pipelines in Jenkins integrated with Git, Ansible, and Nexus/Artifactory for end‑to‑end automation.</li>
+                  <li>Containerized legacy applications with Docker and orchestrated deployments using Kubernetes and OpenShift.</li>
+                  <li>Developed Python and Bash scripts for provisioning, monitoring, backup, and maintenance automation.</li>
+                  <li>Implemented centralized monitoring with Nagios, Splunk, and CloudWatch and validated disaster recovery procedures.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div>
+        <!-- CORE SKILLS -->
+        <section>
+          <h3 class="section-title">Core Skills</h3>
+          <div class="card">
+            <div class="skills-group">
+              <div class="skills-group-title">Version Control &amp; Collaboration</div>
+              <div class="skills-chips">
+                <span class="chip">Git</span>
+                <span class="chip">GitHub</span>
+                <span class="chip">GitLab</span>
+                <span class="chip">Bitbucket</span>
+                <span class="chip">GitFlow</span>
+                <span class="chip">GitOps</span>
+              </div>
+            </div>
+
+            <div class="skills-group">
+              <div class="skills-group-title">CI/CD &amp; Build</div>
+              <div class="skills-chips">
+                <span class="chip">Jenkins</span>
+                <span class="chip">GitLab CI/CD</span>
+                <span class="chip">GitHub Actions</span>
+                <span class="chip">Azure DevOps</span>
+                <span class="chip">AWS CodePipeline</span>
+                <span class="chip">Maven</span>
+                <span class="chip">Ant</span>
+                <span class="chip">SonarQube</span>
+                <span class="chip">Nexus</span>
+                <span class="chip">Artifactory</span>
+                <span class="chip">Argo CD</span>
+              </div>
+            </div>
+
+            <div class="skills-group">
+              <div class="skills-group-title">Containers &amp; Orchestration</div>
+              <div class="skills-chips">
+                <span class="chip">Docker</span>
+                <span class="chip">Kubernetes</span>
+                <span class="chip">EKS</span>
+                <span class="chip">AKS</span>
+                <span class="chip">Kops</span>
+                <span class="chip">Minikube</span>
+                <span class="chip">OpenShift</span>
+                <span class="chip">Helm</span>
+                <span class="chip">Istio</span>
+                <span class="chip">Docker Swarm</span>
+              </div>
+            </div>
+
+            <div class="skills-group">
+              <div class="skills-group-title">Infrastructure as Code</div>
+              <div class="skills-chips">
+                <span class="chip">Terraform</span>
+                <span class="chip">AWS CloudFormation</span>
+                <span class="chip">ARM Templates</span>
+                <span class="chip">Packer</span>
+              </div>
+            </div>
+
+            <div class="skills-group">
+              <div class="skills-group-title">Config &amp; Automation</div>
+              <div class="skills-chips">
+                <span class="chip">Ansible</span>
+                <span class="chip">Chef</span>
+                <span class="chip">Puppet</span>
+                <span class="chip">Python</span>
+                <span class="chip">Bash</span>
+                <span class="chip">PowerShell</span>
+                <span class="chip">Groovy</span>
+                <span class="chip">YAML</span>
+              </div>
+            </div>
+
+            <div class="skills-group">
+              <div class="skills-group-title">Cloud Platforms</div>
+              <div class="skills-chips">
+                <span class="chip">AWS (EC2, S3, RDS, VPC, Route 53, ELB, Auto Scaling, CloudFront, Lambda, ECS, EKS, CloudWatch)</span>
+                <span class="chip">Azure / Azure Gov</span>
+                <span class="chip">GCP (exposure)</span>
+              </div>
+            </div>
+
+            <div class="skills-group">
+              <div class="skills-group-title">Monitoring &amp; Logging</div>
+              <div class="skills-chips">
+                <span class="chip">CloudWatch</span>
+                <span class="chip">Grafana</span>
+                <span class="chip">Prometheus</span>
+                <span class="chip">Nagios</span>
+                <span class="chip">ELK Stack</span>
+                <span class="chip">Splunk</span>
+              </div>
+            </div>
+
+            <div class="skills-group">
+              <div class="skills-group-title">Security &amp; Governance</div>
+              <div class="skills-chips">
+                <span class="chip">IAM / RBAC</span>
+                <span class="chip">Security Groups</span>
+                <span class="chip">SSL/TLS</span>
+                <span class="chip">CloudTrail</span>
+                <span class="chip">WAF</span>
+                <span class="chip">GuardDuty</span>
+                <span class="chip">Snyk</span>
+                <span class="chip">Aqua Security</span>
+                <span class="chip">HashiCorp Vault</span>
+                <span class="chip">CMMC Level 2</span>
+                <span class="chip">FedRAMP</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- RPA & INTEGRATION -->
+        <section>
+          <h3 class="section-title">RPA &amp; Integration</h3>
+          <div class="card">
+            <div class="skills-group">
+              <div class="skills-group-title">RPA Platforms</div>
+              <div class="skills-chips">
+                <span class="chip">UiPath</span>
+                <span class="chip">Automation Anywhere</span>
+              </div>
+            </div>
+            <div class="skills-group">
+              <div class="skills-group-title">Messaging &amp; ESB</div>
+              <div class="skills-chips">
+                <span class="chip">Kafka</span>
+                <span class="chip">TIBCO EMS</span>
+                <span class="chip">TIBCO Rendezvous</span>
+                <span class="chip">MQ/JMS</span>
+                <span class="chip">TIBCO BWCE</span>
+              </div>
+            </div>
+            <p style="font-size:0.84rem;color:var(--muted);margin-top:6px;">
+              Experience designing, deploying, and operating TIBCO and RPA environments end‑to‑end, including installation, upgrades, CI/CD, and production support.
+            </p>
+          </div>
+        </section>
+
+        <!-- ADDITIONAL INFO -->
+        <section>
+          <h3 class="section-title">Additional</h3>
+          <div class="card">
+            <div class="skills-group">
+              <div class="skills-group-title">Databases</div>
+              <div class="skills-chips">
+                <span class="chip">Oracle</span>
+                <span class="chip">SQL Server</span>
+              </div>
+            </div>
+            <div class="skills-group">
+              <div class="skills-group-title">Platforms</div>
+              <div class="skills-chips">
+                <span class="chip">Linux / UNIX</span>
+                <span class="chip">Red Hat</span>
+              </div>
+            </div>
+            <div class="skills-group">
+              <div class="skills-group-title">Strengths</div>
+              <div class="skills-chips">
+                <span class="chip">End‑to‑end SDLC understanding</span>
+                <span class="chip">Production support &amp; on‑call</span>
+                <span class="chip">Process re‑engineering</span>
+                <span class="chip">Cross‑functional collaboration</span>
+                <span class="chip">Mentoring &amp; technical leadership</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <span>© Naga Raju</span>
+      <span>Open to Senior DevOps / Platform / SRE roles</span>
+    </footer>
+  </div>
+</body>
+</html>
